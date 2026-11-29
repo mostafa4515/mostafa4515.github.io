@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية - مغامرات بكار | Privacy Policy</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px;
+    background: #f2f4f6; color: #20262b;
+    font-family: "Segoe UI", Tahoma, "Noto Kufi Arabic", "Noto Sans Arabic", Arial, sans-serif;
+    line-height: 1.8; font-size: 16px;
+  }
+  main {
+    max-width: 760px; margin: 0 auto; background: #ffffff;
+    border-radius: 12px; padding: 28px 26px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.08);
+  }
+  h1 { font-size: 1.45rem; margin: 0 0 4px; color: #0b5d43; }
+  h2 { font-size: 1.08rem; margin: 22px 0 4px; color: #0b5d43; }
+  p  { margin: 6px 0 0; }
+  .updated { color: #6b757d; font-size: .9rem; margin-bottom: 14px; }
+  .intro { margin-top: 10px; }
+  a { color: #0b5d43; }
+  hr { border: none; border-top: 1px solid #dde3e8; margin: 30px 0; }
+  @media (max-width: 480px) {
+    body { padding: 12px 8px; font-size: 15px; }
+    main { padding: 20px 16px; border-radius: 8px; }
+  }
+</style>
+</head>
+<body>
+<main>
+<section dir="rtl" lang="ar">
+<h1>سياسة الخصوصية - مغامرات بكار</h1>
+<p class="updated">آخر تحديث: 30 نوفمبر 2026</p>
+<p class="intro">تنطبق سياسة الخصوصية هذه على لعبة «مغامرات بكار» (اسم الحزمة: <bdi dir="ltr">game.bakar.two</bdi>) على متجر <bdi dir="ltr">Google Play</bdi>، من تطوير <bdi dir="ltr">actoin M.</bdi> نحترم خصوصيتك. لا نطلب منك إنشاء حساب ولا نجمع منك بياناتك الشخصية بشكل مباشر، لكن اللعبة تستخدم مكتبات إعلانية خارجية قد تجمع بعض البيانات كما هو موضح أدناه. وتسري هذه السياسة على الإصدار الحالي وعلى الإصدارات القادمة.</p>
+<h2>1. المعلومات التي نجمعها</h2>
+<p>لا توجد حسابات في اللعبة، ولا نطلب اسمك ولا بريدك الإلكتروني ولا رقم هاتفك ولا جهات الاتصال ولا صورك ولا الميكروفون. غير أن اللعبة تتضمن مكتبات إعلانية خارجية (<bdi dir="ltr">Unity LevelPlay</bdi> و<bdi dir="ltr">Unity Ads</bdi> و<bdi dir="ltr">Meta Audience Network</bdi>)، وقد تجمع هذه المكتبات الأنواع التالية من البيانات: الموقع التقريبي، ومعرّفات الجهاز أو معرّفات أخرى (مثل معرّف الإعلانات)، وتفاعلات التطبيق والإعلانات، وسجلات الأعطال والتشخيص. تُجمع هذه البيانات لأغراض الإعلانات والتسويق والتحليلات ومنع الاحتيال، ويتم جمعها تلقائيًا ولا يمكن إيقافها من داخل اللعبة.</p>
+<h2>2. البيانات المخزنة على جهازك</h2>
+<p>تحفظ اللعبة على جهازك فقط تقدم اللعب، مثل المراحل المفتوحة والنقاط والعملات وإعدادات الصوت. هذه البيانات لا تغادر جهازك، وتُحذف عند حذف اللعبة أو مسح بياناتها من إعدادات الجهاز.</p>
+<h2>3. الإعلانات</h2>
+<p>تعرض اللعبة إعلانات عبر منصة الوساطة الإعلانية <bdi dir="ltr">Unity LevelPlay</bdi> (<bdi dir="ltr">ironSource</bdi>)، ومن خلالها عبر شبكات إعلانية تشمل <bdi dir="ltr">Unity Ads</bdi> و<bdi dir="ltr">Meta Audience Network.</bdi> قد تجمع هذه الشبكات البيانات الموضحة في القسم الأول (الموقع التقريبي، معرّف الإعلانات ومعرّفات الجهاز، التفاعل مع الإعلانات، بيانات الأداء والتشخيص) وتشاركها مع مزوّدي الإعلانات لأغراض عرض الإعلانات وقياس أدائها والتحليلات ومنع الاحتيال. نحدّث نموذج «أمان البيانات» في <bdi dir="ltr">Google Play</bdi> ليتوافق مع هذه السياسة.</p>
+<h2>4. التتبع وملفات تعريف الارتباط والتحليلات</h2>
+<p>قد تستخدم المكتبات الإعلانية معرّف الإعلانات ومعرّفات أخرى وتحليلات لعرض الإعلانات وقياس أدائها. لا نبني نحن ملفات تعريف عن اللاعبين ولا نستخدم أدوات تتبع أخرى غير المكتبات الإعلانية المذكورة أعلاه.</p>
+<h2>5. مشاركة البيانات مع أطراف ثالثة</h2>
+<p>لا نبيع بياناتك. قد تُشارك البيانات المذكورة في القسم الأول مع <bdi dir="ltr">Unity</bdi> (<bdi dir="ltr">LevelPlay</bdi> و<bdi dir="ltr">Unity Ads</bdi>) و<bdi dir="ltr">Meta</bdi> (<bdi dir="ltr">Audience Network</bdi>) لأغراض الإعلانات والتحليلات، وتخضع معالجتها لسياسات الخصوصية الخاصة بهذه الجهات.</p>
+<h2>6. خصوصية الأطفال</h2>
+<p>اللعبة موجّهة لعمر 13 سنة فأكبر وليست موجّهة للأطفال دون 13 عامًا، ولا نجمع عن قصد أي بيانات من أطفال دون هذا العمر.</p>
+<h2>7. أمان البيانات</h2>
+<p>بيانات اللعب تبقى داخل مساحة التطبيق الخاصة على جهازك. وتُنقل البيانات التي تجمعها المكتبات الإعلانية عبر اتصال مشفّر أثناء النقل. لا يوجد حساب في اللعبة. لطلب حذف البيانات المرتبطة بجهازك راسلنا على <bdi dir="ltr"><a href="mailto:abosondos02@gmail.com">abosondos02@gmail.com</a></bdi> وسنعالج طلبك مع شبكات الإعلانات. ويمكنك في أي وقت إعادة تعيين معرّف الإعلانات أو إيقاف الإعلانات المخصصة من إعدادات جهازك.</p>
+<h2>8. التغييرات على هذه السياسة</h2>
+<p>قد نحدّث هذه السياسة من وقت لآخر. سيظهر تاريخ آخر تحديث في أعلى الصفحة، ونوصي بمراجعتها عند تحديث اللعبة.</p>
+<h2>9. التواصل معنا</h2>
+<p>لأي سؤال عن هذه السياسة أو عن خصوصيتك: <bdi dir="ltr"><a href="mailto:abosondos02@gmail.com">abosondos02@gmail.com</a></bdi></p>
+</section>
+<hr>
+<section dir="ltr" lang="en">
+<h1>Privacy Policy - Mughamarat Bakar (مغامرات بكار)</h1>
+<p class="updated">Last updated: November 30, 2026</p>
+<p class="intro">This Privacy Policy applies to the game "Mughamarat Bakar" (مغامرات بكار, package name game.bakar.two) on Google Play, developed by actoin M. We respect your privacy. The game has no accounts and we do not directly collect personal data from you, but the game uses third-party advertising libraries, which may collect some data as described below. This policy applies to the current version and to future versions.</p>
+<h2>1. Information we collect</h2>
+<p>There are no accounts in the game. We do not ask for your name, email address, phone number, contacts, photos or microphone. However, the game includes third-party advertising libraries (Unity LevelPlay, Unity Ads and Meta Audience Network), which may collect the following data types: approximate location, device or other IDs (such as the advertising ID), app and ad interactions, and crash logs and diagnostics. This data is collected for advertising or marketing, analytics and fraud prevention purposes. It is collected automatically and cannot be turned off from inside the game.</p>
+<h2>2. Data stored on your device</h2>
+<p>The game saves only your play progress on your own device, such as unlocked levels, scores, coins and sound settings. This data never leaves your device. It is deleted when you uninstall the game or clear its data in your device settings.</p>
+<h2>3. Advertising</h2>
+<p>The game shows ads through the Unity LevelPlay (ironSource) mediation platform and, through it, ad networks including Unity Ads and Meta Audience Network. These networks may collect the data listed in section 1 (approximate location, advertising ID and device identifiers, interactions with ads, performance and diagnostics data) and share it with their advertising partners to show ads, measure their performance, for analytics and for fraud prevention.</p>
+<h2>4. Tracking, cookies and analytics</h2>
+<p>The advertising libraries may use the advertising ID, other identifiers and analytics to show ads and measure their performance. We do not build profiles of players ourselves and we do not use any tracking tools other than the advertising libraries named above.</p>
+<h2>5. Sharing data with third parties</h2>
+<p>We do not sell your data. The data listed in section 1 may be shared with Unity (LevelPlay and Unity Ads) and Meta (Audience Network) for advertising and analytics purposes. Their handling of this data is covered by their own privacy policies.</p>
+<h2>6. Children's privacy</h2>
+<p>The game is intended for ages 13 and up and is not directed at children under 13. We do not knowingly collect any data from children under 13.</p>
+<h2>7. Data security</h2>
+<p>Your play data stays in the game's private app storage on your device. Data collected by the advertising libraries is encrypted in transit. There is no account in the game. To request deletion of data associated with your device, email <a href="mailto:abosondos02@gmail.com">abosondos02@gmail.com</a> and we will process your request with the ad networks. You can also reset your advertising ID or turn off personalized ads at any time in your device settings.</p>
+<h2>8. Changes to this policy</h2>
+<p>We may update this policy from time to time. The "Last updated" date at the top shows the latest version. Please review it when you update the game.</p>
+<h2>9. Contact us</h2>
+<p>If you have questions about this policy or your privacy, contact: <a href="mailto:abosondos02@gmail.com">abosondos02@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
